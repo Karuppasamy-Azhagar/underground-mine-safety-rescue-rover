@@ -1,0 +1,27 @@
+UNDERGROUND MINE SAFETY RESCUE ROVER — COMPONENTS FROM SUPPLIED FIRMWARE
+
+Main controller / camera
+- ESP32-S3 N16R8 camera development board (camera pin map in sketch is board-specific)
+- Compatible DVP camera sensor/module
+
+Motion
+- L298N motor driver
+- Rover DC motors and chassis
+- Two wheel encoder signal outputs
+- Camera pan servo
+- Camera tilt servo
+- Ultrasonic scan servo
+
+Sensors
+- DHT11 temperature and humidity sensor
+- MQ-6 gas sensor module (raw analog reading only; not a certified gas detector)
+- MPU6500 IMU
+- HC-SR04 ultrasonic distance sensor
+- Two analog voltage-sensor modules (motor battery and logic/servo supply inputs)
+
+Other
+- Suitable regulated power supplies / battery arrangement
+- Jumper wires and mounting hardware
+- Phone or laptop with Wi-Fi and a browser for the dashboard
+
+Note: The source code names these parts and GPIO assignments. Exact module variants, supply requirements and physical wiring must be confirmed from each module's datasheet and the exact ESP32-S3 board schematic.
