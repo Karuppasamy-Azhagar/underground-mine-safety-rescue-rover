@@ -62,9 +62,7 @@ The exact camera sensor and ESP32-S3 board pinout must match the definitions in 
 
 Karuppasamy Azhagar — Second-Year B.E. Electronics and Communication Engineering Student.
 
-## GPIO Pin Mapping Status
 
-The repository currently does not contain the `.ino` firmware source file. Therefore, exact GPIO assignments cannot be verified from source code and are intentionally not guessed. Add the current firmware to this repository before publishing a pin-by-pin wiring table.
 
 ## Circuit Diagram
 
