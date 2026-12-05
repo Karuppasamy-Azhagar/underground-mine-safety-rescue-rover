@@ -60,10 +60,18 @@ The exact camera sensor and ESP32-S3 board pinout must match the definitions in 
 
 ## Project author
 
-Karuppasamy Azhagar — Electronics and Communication Engineering.
+Karuppasamy Azhagar — Second-Year B.E. Electronics and Communication Engineering Student.
 
 ## GPIO Pin Mapping Status
 
+The repository currently does not contain the `.ino` firmware source file. Therefore, exact GPIO assignments cannot be verified from source code and are intentionally not guessed. Add the current firmware to this repository before publishing a pin-by-pin wiring table.
 
+## Circuit Diagram
 
-![Underground mine safety rescue rover project photo](WhatsApp%20Image%202026-12-04%20at%2011.11.31%20PM.jpeg)
+![Underground mine safety rescue rover system diagram](circuit-diagram%20(1).png)
+
+[Open circuit diagram](circuit-diagram%20(1).png)
+
+## Real-Time Working Images
+
+![Underground mine safety rescue rover real-time working image](REAL%20TIME%20IMAGES.jpeg)
