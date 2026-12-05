@@ -57,9 +57,6 @@ The exact camera sensor and ESP32-S3 board pinout must match the definitions in 
 - Treat MQ-6 readings as demonstration-only raw values; do not use them to decide whether an environment is safe.
 - Keep a physical power disconnect available and supervise all moving parts.
 
-## Firmware status
-
-This repository documents the supplied source. The sketch has not been represented as compile-tested, electrically validated or field-tested. Confirm compilation and verify each connection on the exact board before a controlled demonstration.
 
 ## Project author
 
