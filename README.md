@@ -64,3 +64,11 @@ This repository documents the supplied source. The sketch has not been represent
 ## Project author
 
 Karuppasamy Azhagar — Electronics and Communication Engineering.
+
+## GPIO Pin Mapping Status
+
+A firmware source file is not currently present in this repository's root contents. The README and `components.txt` identify the intended ESP32-S3, sensors, motor driver and servos, but they do not provide a verifiable source-code GPIO map. To avoid publishing guessed wiring, exact GPIO assignments are intentionally **not listed** here. Add the actual `.ino` firmware (or its complete pin-definition section) before documenting pin-to-pin connections. The ESP32-S3 camera board pinout is board-specific and must be matched to its schematic.
+
+## Real-Time Working Images
+
+![Underground mine safety rescue rover project photo](WhatsApp%20Image%202026-12-04%20at%2011.11.31%20PM.jpeg)
