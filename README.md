@@ -64,8 +64,3 @@ This repository documents the supplied source. The sketch has not been represent
 ## Project author
 
 Karuppasamy Azhagar — Electronics and Communication Engineering.
-## System Wiring Overview
-
-![Underground mine safety rover system overview](circuit/underground-mine-safety-rover-system.svg)
-
-[Open system diagram](circuit/underground-mine-safety-rover-system.svg)
