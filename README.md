@@ -44,7 +44,7 @@ The exact camera sensor and ESP32-S3 board pinout must match the definitions in 
 
 ## Firmware and repository files
 
-- `Underground_Mine_Safety_Rover.ino` — current ESP32-S3 rover firmware source (upload this sketch from the project files).
+- Firmware source: the current `Underground_Mine_Safety_Rover.ino` sketch is being prepared for repository upload; use the wiring section above as the pinout reference for that source.
 - `README.md` — project overview, setup and limitations.
 - `components.txt` — concise component inventory.
 
